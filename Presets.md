@@ -80,7 +80,7 @@
 - **Match Mode**: Opportunistic
 - **Keyboard Shortcut**: NumPad-2
 
-# Movies
+# Movies: Pre-process
 **Files**: `Use Original Files selection`
 
 **Format**:
